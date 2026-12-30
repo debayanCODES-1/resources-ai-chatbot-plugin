@@ -1,0 +1,16 @@
+Jenkins 2.596
+workflow-cps 4412.v58130db_d7092
+workflow-job 1626.v2e72c026901f
+workflow-api 1429.v7a_1b_efb_a_f7c5
+
+cleanup-only result=FAILURE
+node=10 type=FlowEndNode parents=[9] origin=9 error=cleanup failure
+node=9 type=StepEndNode parents=[7, 8] origin=9 error=cleanup failure
+origins=[9:cleanup failure]
+
+branch-then-cleanup result=FAILURE
+node=10 type=FlowEndNode parents=[9] origin=10 error=cleanup failure
+node=9 type=StepEndNode parents=[7, 8] origin=7 error=test failure
+node=7 type=StepEndNode parents=[5] origin=7 error=test failure
+origins=[10:cleanup failure, 7:test failure]
+PASS
