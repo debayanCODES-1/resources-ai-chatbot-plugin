@@ -1,0 +1,10 @@
+test_late_result_cannot_revive_cancelled_run (__main__.Recovery.test_late_result_cannot_revive_cancelled_run) ... ok
+test_missing_result_does_not_retry (__main__.Recovery.test_missing_result_does_not_retry) ... ok
+test_no_evidence_reuse_if_revoked_or_expired (__main__.Recovery.test_no_evidence_reuse_if_revoked_or_expired) ... ok
+test_two_tabs_and_crash_before_checkpoint (__main__.Recovery.test_two_tabs_and_crash_before_checkpoint) ... ok
+test_unknown_schema_stops_replay (__main__.Recovery.test_unknown_schema_stops_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.229s
+
+OK
